@@ -31,4 +31,16 @@
   <url><loc>https://houssammoallem.com/de/projects/millionbridges-payment-orchestration.html</loc><lastmod>2026-07-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><xhtml:link rel="alternate" hreflang="en" href="https://houssammoallem.com/projects/millionbridges-payment-orchestration.html"/></url>
   <url><loc>https://houssammoallem.com/de/projects/millionbridges-rebrand-biometric.html</loc><lastmod>2026-07-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><xhtml:link rel="alternate" hreflang="en" href="https://houssammoallem.com/projects/millionbridges-rebrand-biometric.html"/></url>
   <url><loc>https://houssammoallem.com/de/projects/mcn-bidding-portal.html</loc><lastmod>2026-08-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><xhtml:link rel="alternate" hreflang="en" href="https://houssammoallem.com/projects/mcn-bidding-portal.html"/></url>
+  <url>
+    <loc>https://houssammoallem.com/privacy.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://houssammoallem.com/de/privacy.html</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
 </urlset>
