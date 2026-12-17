@@ -43,4 +43,6 @@
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
+  <!-- interactive demo -->
+  <url><loc>https://houssammoallem.com/extensions/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
